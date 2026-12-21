@@ -1,0 +1,38 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-21 20:32:56,047 [    INFO] Validating 7 files
+2026-12-21 20:33:07,882 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:08,251 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:08,772 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:09,294 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:09,343 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:09,410 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:09,507 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:34:16,299 [    INFO] [1/7] sub-M-YQ0201-29/sub-M-YQ0201-29_ses-sparseOpto_behavior+ophys.nwb: 1 issue
+2026-12-21 20:34:18,435 [    INFO] [2/7] sub-M-YQ0201-27/sub-M-YQ0201-27_ses-sparseOpto_behavior+ophys.nwb: 1 issue
+2026-12-21 20:34:22,271 [    INFO] [3/7] sub-M-YQ0201-29/sub-M-YQ0201-29_ses-sparsePulseHad_behavior+ophys.nwb: 5 issues
+2026-12-21 20:34:22,467 [    INFO] [4/7] sub-M-YQ0201-27/sub-M-YQ0201-27_ses-behavior_behavior+ophys.nwb: OK
+2026-12-21 20:34:22,521 [    INFO] [5/7] sub-M-YQ0201-29/sub-M-YQ0201-29_ses-behavior_behavior+ophys.nwb: OK
+2026-12-21 20:34:24,281 [    INFO] [6/7] sub-M-YQ0201-27/sub-M-YQ0201-27_ses-sparsePulseHad_behavior+ophys.nwb: 5 issues
+2026-12-21 20:37:08,817 [    INFO] [7/7] sub-M-YQ0201-29/sub-M-YQ0201-29_ses-behavior-rawexcerpt_behavior+ophys.nwb: 1 issue
+2026-12-21 20:37:09,856 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 20
+By severity:
+  WARNING: 13
+  INFO: 7
+By validator:
+  nwbinspector: 13
+  dandi: 7
+By standard:
+  N/A: 13
+  DANDI-LAYOUT: 7
+2026-12-21 20:37:09,857 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.32.53Z-4042.log
+2026-12-21 20:37:10,799 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.37.10Z-7527.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
